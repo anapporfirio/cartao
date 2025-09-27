@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>Formulário de Pagamento</title>
+</head>
+<body>
+    <img src="visa.png" alt="Visa" width="80">
+    <img src="mastercard.png" alt="MasterCard" width="80">
+  </div>
+  <h1>Formulário de Pagamento</h1>
+  <form>
+    <fieldset>
+      <legend><b>Informações de Contato</b></legend>
+      <p><label>Nome: <input type="text"></label></p>
+      <p><label>E-mail: <input type="email"></label></p>
+      <p><label>Telefone: <input type="tel"></label></p>
+      <p><label>CPF: <input type="text"></label></p>
+    </fieldset>
+    <fieldset>
+      <legend><b>Cartão de crédito</b></legend>
+
+      <div style="display:flex; gap:40px; align-items:center;">
+        <input type="radio" name="bandeira" valeu="visa">Visa</>
+        <input type="radio" name="bandeira" value="mastercard">MasterCard</
+      </div>
+      <p>Número: <input type="text" maxlength="19"></p>
+      <p>Código de Segurança: <input type="text" maxlength="4"></p>
+      <p>Data de validade: <input type="text" placeholder="MM/AAAA"></p>
+    </fieldset>
+    <p>
+      <input type=submit value="Enviar">
+      <input type=reset value="Apagar Registros">
+    </p>
+  </form>
+</body>
+</html>
